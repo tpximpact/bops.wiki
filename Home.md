@@ -1,7 +1,7 @@
 Our setup notes for using BOP's
 
-BOPS: https://github.com/unboxed/bops
-ODP schema repo: https://github.com/theopensystemslab/digital-planning-data-schemas
+- BOPS: https://github.com/unboxed/bops
+- ODP schema repo: https://github.com/theopensystemslab/digital-planning-data-schemas
 
 
 # checkout repo
