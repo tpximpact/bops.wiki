@@ -128,3 +128,10 @@ user.update(password: '', otp_required_for_login: false, confirmed_at: Time.zone
 # Feedback
 
 - Legislation in the seed data
+
+
+# Known issues
+
+## Database not initialising
+
+add `COPY ./initdb-postgis.sh /docker-entrypoint-initdb.d/10_postgis.sh` into `docker/postgis/Dockerfile`
