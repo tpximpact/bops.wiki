@@ -1,3 +1,15 @@
+# Daily updates
+
+check https://github.com/tpximpact/bops and make sure main is in sync with bops repo
+
+Update code and applicants submodule
+
+```sh
+git pull
+git submodule update
+```
+
+
 Our setup notes for using BOP's
 
 - BOPS: https://github.com/unboxed/bops
