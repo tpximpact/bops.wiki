@@ -233,8 +233,7 @@ namespace :dpr_things do
   task setup: :environment do
     puts "\n\n"
     puts "Setting up the development environment..."
-    # password = PasswordGenerator.call
-    password = "via6nlFEt$fO7-uZ"
+    password = PasswordGenerator.call
     puts "SAVE THIS PASSWORD: #{password}"
     puts "\n\n"
 
@@ -386,4 +385,5 @@ namespace :dpr_things do
     FactoryBot.create(:determined_planning_application, local_authority: local_authority)
   end
 end
+
 ```
